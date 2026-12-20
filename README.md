@@ -2,7 +2,7 @@
 
 Este projeto é o **MVP** desenvolvido para a disciplina **Desenvolvimento Front-end Avançado**, utilizando **React**, **Vite** e **React Router**.
 
-O objetivo é aplicar na prática os conceitos de componentização, gerenciamento de estados e roteamento de páginas em uma aplicação interativa. O **CafeLab** auxilia na escolha e no preparo de 7 métodos clássicos de café (Hario V60, Prensa Francesa, Espresso, Cafeteira Moka, Coador Melitta, Coador de Pano e Café Turco), oferecendo busca filtrável, calculadora reativa de proporção (café × água) e cronômetro guiado passo a passo.
+O objetivo é aplicar na prática os conceitos de componentização, gerenciamento de estados e roteamento de páginas em uma aplicação interativa. O **CafeLab** auxilia na escolha e no preparo de 7 métodos clássicos de café (Hario V60, Prensa Francesa, Espresso, Cafeteira Moka, Coador Melitta, Coador de Pano e Café Turco), oferecendo busca filtrável, calculadora reativa de proporção (café × água) e passo a passo guiado com cronômetro.
 
 ## Funcionalidades e Estrutura
 
