@@ -1,0 +1,268 @@
+[
+  {
+    "id": "v60",
+    "nome": "Hario V60",
+    "tagline": "Xícara limpa, aromática e com acidez equilibrada",
+    "dificuldade": "Intermediário",
+    "intensidade": "Suave a Média",
+    "moagem": "Média-fina",
+    "temperatura": 93,
+    "proporcao": 15,
+    "pesoEmGramas": 20,
+    "tempoTotalSegundos": 180,
+    "cor": "#b45309",
+    "descricao": "O porta-filtro cônico com ranhuras espirais acelera a passagem da água, destacando notas florais e frutadas do grão.",
+    "glossario": {
+      "bloom": "Pré-infusão inicial com pouca água quente para liberar o gás CO2 retido após a torra.",
+      "proporcao": "Proporção 1:15 indica 15 ml de água para cada 1 g de café moído."
+    },
+    "passos": [
+      {
+        "titulo": "Pré-infusão (Bloom)",
+        "duracaoSegundos": 40,
+        "percentualAgua": 0.2,
+        "instrucao": "Umedeça todo o pó em movimentos circulares suaves e aguarde a desgaseificação."
+      },
+      {
+        "titulo": "Primeiro despejo",
+        "duracaoSegundos": 50,
+        "percentualAgua": 0.4,
+        "instrucao": "Despeje do centro para as bordas em fluxo contínuo, evitando jogar água direto no papel."
+      },
+      {
+        "titulo": "Despejo final e drenagem",
+        "duracaoSegundos": 90,
+        "percentualAgua": 0.4,
+        "instrucao": "Complete o volume total de água e aguarde toda a bebida escorrer para a jarra."
+      }
+    ]
+  },
+  {
+    "id": "prensa-francesa",
+    "nome": "Prensa Francesa",
+    "tagline": "Bebida encorpada, licorosa e cheia de óleos naturais",
+    "dificuldade": "Iniciante",
+    "intensidade": "Alta",
+    "moagem": "Grossa",
+    "temperatura": 94,
+    "proporcao": 12,
+    "pesoEmGramas": 25,
+    "tempoTotalSegundos": 270,
+    "cor": "#6c3428",
+    "descricao": "Método de imersão total com filtro de tela metálica. Preserva os óleos do café, resultando em textura densa e marcante.",
+    "glossario": {
+      "bloom": "Nesta etapa, a água envolve todo o pó formando uma crosta aromática na superfície.",
+      "proporcao": "Proporção 1:12 gera uma extração mais concentrada e encorpada."
+    },
+    "passos": [
+      {
+        "titulo": "Hidratação inicial",
+        "duracaoSegundos": 30,
+        "percentualAgua": 0.3,
+        "instrucao": "Adicione parte da água sobre o pó grosso e mexa delicadamente com uma colher."
+      },
+      {
+        "titulo": "Infusão completa",
+        "duracaoSegundos": 210,
+        "percentualAgua": 0.7,
+        "instrucao": "Complete com o restante da água, encoste a tampa sem abaixar o êmbolo e aguarde."
+      },
+      {
+        "titulo": "Pressionar e servir",
+        "duracaoSegundos": 30,
+        "percentualAgua": 0,
+        "instrucao": "Abaixe o êmbolo devagar até o fundo e sirva imediatamente para não amargar."
+      }
+    ]
+  },
+  {
+    "id": "espresso",
+    "nome": "Espresso",
+    "tagline": "Extração sob alta pressão, crema densa e sabor concentrado",
+    "dificuldade": "Avançado",
+    "intensidade": "Muito Alta",
+    "moagem": "Fina",
+    "temperatura": 93,
+    "proporcao": 2,
+    "pesoEmGramas": 18,
+    "tempoTotalSegundos": 30,
+    "cor": "#292524",
+    "descricao": "Água quente forçada a cerca de 9 bar de pressão atravessa o café finamente moído e compactado, produzindo bebida curta e intensa.",
+    "glossario": {
+      "bloom": "No espresso, equivale à pré-infusão em baixa pressão que umedece o bolo de café antes dos 9 bar.",
+      "proporcao": "Proporção 1:2 representa o rendimento na xícara (ex.: 18 g de pó geram 36 ml de espresso)."
+    },
+    "passos": [
+      {
+        "titulo": "Pré-infusão sob baixa pressão",
+        "duracaoSegundos": 6,
+        "percentualAgua": 0.15,
+        "instrucao": "Acione a extração para saturar o bolo de café compactado no porta-filtro sem canalizar."
+      },
+      {
+        "titulo": "Extração principal (9 bar)",
+        "duracaoSegundos": 19,
+        "percentualAgua": 0.7,
+        "instrucao": "Acompanhe o fluxo contínuo e espesso com coloração avelã-dourada."
+      },
+      {
+        "titulo": "Finalização e crema",
+        "duracaoSegundos": 5,
+        "percentualAgua": 0.15,
+        "instrucao": "Interrompa o fluxo ao atingir o volume alvo para preservar doçura e evitar amargor."
+      }
+    ]
+  },
+  {
+    "id": "moka",
+    "nome": "Cafeteira Moka",
+    "tagline": "Intenso, tradicional e próximo ao estilo espresso",
+    "dificuldade": "Intermediário",
+    "intensidade": "Muito Alta",
+    "moagem": "Média-fina",
+    "temperatura": 96,
+    "proporcao": 10,
+    "pesoEmGramas": 18,
+    "tempoTotalSegundos": 240,
+    "cor": "#991b1b",
+    "descricao": "A pressão do vapor na base empurra a água quente pelo funil de café, criando uma bebida robusta e aromática no fogão.",
+    "glossario": {
+      "bloom": "Na Moka, usar água já pré-aquecida na base evita cozinhar o pó antes da subida.",
+      "proporcao": "Proporção 1:10 produz uma xícara curta e concentrada, ideal pura ou com leite."
+    },
+    "passos": [
+      {
+        "titulo": "Montagem com água quente",
+        "duracaoSegundos": 60,
+        "percentualAgua": 1.0,
+        "instrucao": "Coloque a água aquecida até abaixo da válvula de segurança, encaixe o funil sem compactar o pó e rosqueie."
+      },
+      {
+        "titulo": "Subida em fogo baixo",
+        "duracaoSegundos": 150,
+        "percentualAgua": 0,
+        "instrucao": "Leve ao fogo mínimo com a tampa aberta e acompanhe o café subir em fluxo cremoso."
+      },
+      {
+        "titulo": "Interrupção térmica",
+        "duracaoSegundos": 30,
+        "percentualAgua": 0,
+        "instrucao": "Assim que começar a borbulhar claro, desligue o fogo e resfrie a base rapidamente para encerrar a extração."
+      }
+    ]
+  },
+  {
+    "id": "melitta",
+    "nome": "Coador Melitta",
+    "tagline": "Clássico do dia a dia, acolhedor e equilibrado",
+    "dificuldade": "Iniciante",
+    "intensidade": "Média",
+    "moagem": "Média",
+    "temperatura": 92,
+    "proporcao": 15,
+    "pesoEmGramas": 20,
+    "tempoTotalSegundos": 180,
+    "cor": "#92400e",
+    "descricao": "O formato trapezoidal com fundo plano restringe levemente o fluxo, oferecendo perdão técnico e consistência fácil de repetir.",
+    "glossario": {
+      "bloom": "Umedecer o pó antes de despejar toda a água evita gosto ácido desigual.",
+      "proporcao": "Proporção 1:15 entrega o equilíbrio clássico de café coado brasileiro."
+    },
+    "passos": [
+      {
+        "titulo": "Pré-infusão",
+        "duracaoSegundos": 35,
+        "percentualAgua": 0.2,
+        "instrucao": "Molhe o café moído no fundo do filtro escaldado e aguarde alguns segundos."
+      },
+      {
+        "titulo": "Despejo principal",
+        "duracaoSegundos": 65,
+        "percentualAgua": 0.4,
+        "instrucao": "Despeje em círculos lentos sem deixar a água subir até a borda do filtro."
+      },
+      {
+        "titulo": "Complemento e descanso",
+        "duracaoSegundos": 80,
+        "percentualAgua": 0.4,
+        "instrucao": "Finalize o volume de água e aguarde a filtragem terminar antes de servir."
+      }
+    ]
+  },
+  {
+    "id": "coador-de-pano",
+    "nome": "Coador de Pano (Meia)",
+    "tagline": "Tradição brasileira com corpo aveludado e doçura marcante",
+    "dificuldade": "Iniciante",
+    "intensidade": "Média",
+    "moagem": "Média",
+    "temperatura": 92,
+    "proporcao": 14,
+    "pesoEmGramas": 20,
+    "tempoTotalSegundos": 180,
+    "cor": "#713f12",
+    "descricao": "O tecido de algodão deixa passar mais óleos naturais que o papel, gerando uma xícara macia, doce e com textura aveludada.",
+    "glossario": {
+      "bloom": "Além de umedecer o pó, escaldar bem o pano antes do preparo remove resíduos e aquece o tecido.",
+      "proporcao": "Proporção 1:14 realça o corpo macio característico da filtragem em tecido."
+    },
+    "passos": [
+      {
+        "titulo": "Pré-infusão no pano escaldado",
+        "duracaoSegundos": 35,
+        "percentualAgua": 0.2,
+        "instrucao": "Com o coador já escaldado e sem excesso de água, umedeça todo o pó suavemente."
+      },
+      {
+        "titulo": "Despejo contínuo",
+        "duracaoSegundos": 65,
+        "percentualAgua": 0.45,
+        "instrucao": "Despeje a água em espiral do centro para fora, mantendo o fluxo estável."
+      },
+      {
+        "titulo": "Finalização e escoamento",
+        "duracaoSegundos": 80,
+        "percentualAgua": 0.35,
+        "instrucao": "Complete a água restante e deixe escorrer naturalmente sem espremer o tecido."
+      }
+    ]
+  },
+  {
+    "id": "cafe-turco",
+    "nome": "Café Turco (Ibrik)",
+    "tagline": "Aromático, espesso e preparado sem filtragem direto no fogo",
+    "dificuldade": "Avançado",
+    "intensidade": "Muito Alta",
+    "moagem": "Extrafina (talco)",
+    "temperatura": 95,
+    "proporcao": 10,
+    "pesoEmGramas": 10,
+    "tempoTotalSegundos": 180,
+    "cor": "#c2410c",
+    "descricao": "Um dos métodos mais antigos do mundo: o pó extrafino é aquecido lentamente com água no ibrik até formar espuma rica, sem passar por filtro.",
+    "glossario": {
+      "bloom": "No ibrik, o pó é misturado em água fria ou morna antes de ir ao fogo para hidratar por igual.",
+      "proporcao": "Proporção 1:10 cria uma bebida curta, intensa e com textura densa."
+    },
+    "passos": [
+      {
+        "titulo": "Mistura inicial no ibrik",
+        "duracaoSegundos": 30,
+        "percentualAgua": 1.0,
+        "instrucao": "Adicione a água fria e o pó extrafino no ibrik e mexa delicadamente antes de acender o fogo."
+      },
+      {
+        "titulo": "Aquecimento lento até subir espuma",
+        "duracaoSegundos": 105,
+        "percentualAgua": 0,
+        "instrucao": "Aqueça em fogo mínimo sem mexer; retire do fogo assim que a espuma subir antes de ferver."
+      },
+      {
+        "titulo": "Decantação na xícara",
+        "duracaoSegundos": 45,
+        "percentualAgua": 0,
+        "instrucao": "Sirva devagar preservando a espuma e aguarde o pó assentar no fundo antes de beber."
+      }
+    ]
+  }
+]
